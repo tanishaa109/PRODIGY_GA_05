@@ -243,6 +243,23 @@ Apply the artistic style of one image to the content of another image using Neur
 
 ---
 
+## ☁️ Google Colab Recommendation
+
+This project was developed and tested using **Google Colab**.
+
+If the notebook does not render properly on GitHub or if you encounter local environment issues, follow these steps:
+
+1. Download the `.ipynb` notebook file from this repository.
+2. Open **Google Colab**.
+3. Upload the notebook.
+4. Run all cells sequentially.
+5. Upload the required content and style images when prompted.
+
+Google Colab automatically handles most dependencies and provides GPU support, making execution faster and more reliable.
+
+> **Note:** Some imports such as `google.colab` are specifically designed for Google Colab and may show warnings in local IDEs like VS Code. These warnings do not affect the functionality of the notebook when executed in Colab.
+
+
 ## 👩‍💻 Author
 
 **Tanisha Sharma**
