@@ -251,11 +251,3 @@ B.Tech Computer Science Engineering (Artificial Intelligence)
 
 Passionate about Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, and Generative AI.
 
-### Connect With Me
-
-* GitHub: Your GitHub Profile
-* LinkedIn: Your LinkedIn Profile
-
----
-
-⭐ If you found this project interesting, consider giving the repository a star.
